@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+frontend/dist/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+runtime/
+node/
+release/
+shots/

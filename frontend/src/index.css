@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg0: #0d0f11;
+  --color-bg1: #14171a;
+  --color-bg2: #1b1f23;
+  --color-bg3: #252a2f;
+  --color-line: #2b3137;
+  --color-txt: #d9dee2;
+  --color-dim: #8f99a2;
+  --color-faint: #6b757e;
+  --color-blue: #3a8dde;
+  --color-orange: #f0801e;
+  --color-ok: #45b87a;
+  --color-bad: #e5584f;
+  --color-warn: #e3b324;
+  --font-sans: 'Segoe UI', 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'WenQuanYi Zen Hei', sans-serif;
+  --font-num: Bahnschrift, 'DIN Alternate', 'Segoe UI', 'Microsoft YaHei UI', 'WenQuanYi Zen Hei', sans-serif;
+  --font-mono: Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', 'Microsoft YaHei UI', monospace;
+}
+html { font-size: 13px; }
+/* 2K 与 4K 屏幕整体放大 */
+@media (min-width: 2300px) { html { font-size: 15px; } .lucide { scale: 1.12; } }
+@media (min-width: 3400px) { html { font-size: 21px; } .lucide { scale: 1.45; } }
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-bg0); color: var(--color-txt); font-family: var(--font-sans); overflow: hidden; -webkit-font-smoothing: antialiased; }
+.num { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
+* { scrollbar-width: thin; scrollbar-color: #3a4148 transparent; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.45; }
+:focus-visible { outline: 1px solid var(--color-blue); outline-offset: 1px; }
+input[type='range'] { -webkit-appearance: none; appearance: none; height: 1.1rem; background: transparent; width: 100%; margin: 0; }
+input[type='range']::-webkit-slider-runnable-track { height: 3px; border-radius: 2px; background: linear-gradient(to right, var(--color-blue) var(--p, 0%), #353c43 var(--p, 0%)); }
+input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 9px; height: 15px; margin-top: -6px; border-radius: 2px; background: #dfe4e8; }
+input[type='range']:hover::-webkit-slider-thumb { background: #fff; }
+input[type='number'] { -moz-appearance: textfield; appearance: textfield; }
+input[type='number']::-webkit-inner-spin-button { display: none; }
+select { background: var(--color-bg0); border: 1px solid var(--color-line); border-radius: 3px; padding: 0.3rem 0.45rem; width: 100%; }
+@keyframes slidein { from { opacity: 0; transform: translateY(6px); } }
+.appear { animation: slidein 0.18s ease-out; }
+@media (prefers-reduced-motion: reduce) { .appear { animation: none; } }
