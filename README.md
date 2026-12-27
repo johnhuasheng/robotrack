@@ -1,3 +1,23 @@
+# RoboTrack 智能小车实验室
+
+设计赛道，调整循迹算法和车辆参数，再通过模拟比赛、视觉反馈和实验报告比较小车的运行表现。
+
+[手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/robotrack/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [使用教程](https://github.com/johnhuasheng/robotrack/blob/main/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)
+- [赛道样例](https://github.com/johnhuasheng/robotrack/tree/main/examples/tracks)
+- [实车测量](https://github.com/johnhuasheng/robotrack/blob/main/docs/%E5%AE%9E%E8%BD%A6%E6%B5%8B%E9%87%8F.md)
+
+手机可阅读说明并查看项目资料。完整功能需要在电脑上安装依赖或连接相应设备。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # RoboTrack 智能小车竞赛仿真实验室
 
 在一台电脑上完成智能小车的赛道设计、算法开发、参数整定、模拟竞赛和实验报告。小车由电机、轮胎和车体的动力学方程驱动，寻迹结果来自真实运行的控制算法，没有预设路径。
